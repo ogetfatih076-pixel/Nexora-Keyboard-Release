@@ -2,7 +2,7 @@
 
 Android TV, Google TV ve Android telefonlar için Türkçe sanal klavye ve **Telefondan TV Box'a Wi-Fi Yazma / Sesli Arama** uygulaması.
 
-## Doğrudan İndirme Bağlantısı (v1.2.0)
+## Doğrudan İndirme Bağlantısı (v1.3.3)
 
 - **Nexora Klavye APK (1.2.0):** [NexoraKeyboard.apk](https://github.com/ogetfatih076-pixel/Nexora-Keyboard-Release/releases/latest/download/NexoraKeyboard.apk)
 - **Tüm Sürümler:** [Nexora-Keyboard Releases](https://github.com/ogetfatih076-pixel/Nexora-Keyboard-Release/releases)
