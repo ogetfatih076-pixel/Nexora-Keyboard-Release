@@ -2,16 +2,15 @@
 
 Android TV, Google TV ve Android telefonlar iÃ§in TÃ¼rkÃ§e sanal klavye ve **Telefondan TV Box'a Wi-Fi Yazma / Sesli Arama** uygulamasÄ±.
 
-## DoÄŸrudan Ä°ndirme BaÄŸlantÄ±sÄ± (v1.4.2)
+## DoÄŸrudan Ä°ndirme BaÄŸlantÄ±sÄ± (v1.4.3)
 
-- **Nexora Klavye APK (v1.4.2):** [NexoraKeyboard.apk](https://github.com/ogetfatih076-pixel/Nexora-Keyboard-Release/releases/latest/download/NexoraKeyboard.apk)
+- **Nexora Klavye APK (v1.4.3):** [NexoraKeyboard.apk](https://github.com/ogetfatih076-pixel/Nexora-Keyboard-Release/releases/latest/download/NexoraKeyboard.apk)
 - **TÃ¼m SÃ¼rÃ¼mler:** [Nexora-Keyboard Releases](https://github.com/ogetfatih076-pixel/Nexora-Keyboard-Release/releases)
 
-## Yenilikler (v1.4.2)
-- TV'de etkin bir yazÄ± alanÄ± yokken uzaktan yazma artÄ±k "baÅŸarÄ±lÄ±" sayÄ±lmÄ±yor; telefonda **"TV'de bir yazÄ± alanÄ± aÃ§Ä±k deÄŸil"** uyarÄ±sÄ± gÃ¶rÃ¼nÃ¼yor.
-- Yazma istekleri hem etkin klavye baÄŸlantÄ±sÄ±nÄ± hem de gerÃ§ek bir metin alanÄ±nÄ± doÄŸruluyor; metin sessizce kaybolmuyor.
-- Telefonda **PIN Kaydet & DoÄŸrula** ve `/api/auth` kontrolÃ¼ (v1.4.1).
-- TV ayarlarÄ±nda PIN yenilemek iÃ§in onay isteniyor (v1.4.1).
+## Yenilikler (v1.4.3)
+- TR-Q/TR-F dÃ¼zenlerinde Shift ile **i â†’ Ä°** (Ã¶nceden I gÃ¶rÃ¼nÃ¼yordu); **Ä± â†’ I** doÄŸru.
+- Ã–neri motoru TÃ¼rkÃ§e harf kurallarÄ±yla Ã§alÄ±ÅŸÄ±yor ("Ä°stanbul" Ã¶nerileri ve cÃ¼mle baÅŸÄ± bÃ¼yÃ¼tme dÃ¼zeldi).
+- Telefonda **PIN Kaydet & DoÄŸrula** sonucu PIN alanÄ±nÄ±n hemen altÄ±nda ve Toast olarak gÃ¶rÃ¼nÃ¼yor; Enter ile de doÄŸrulanÄ±yor.
 
 ## KullanÄ±m
 1. **TV Box'ta:** Ayarlar -> Cihaz Tercihleri -> Klavye Ã¼zerinden Nexora Klavye'yi etkinleÅŸtirin. Uygulama ayarlarÄ±ndan **Telefondan Yazma Sunucusu**'nu aÃ§Ä±n.
